@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wildlife | WildCare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>WildCare</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="wildlife.html">Wildlife</a>
+        <a href="donate.html">Donate</a>
+        <a href="volunteer.html">Volunteer</a>
+    </nav>
+</header>
+
+<main>
+    <!-- 1. Introduction -->
+    <section class="welcome">
+        <h1>African Wildlife</h1>
+        <p>Africa is home to some of the most amazing animals on Earth, from the
+        savannas of Kenya to the forests of Central Africa. Many of these species
+        are threatened by poaching and loss of habitat. Learn about them below,
+        then test your knowledge with our quiz.</p>
+        <a href="#quiz" class="button">Take the Quiz</a>
+    </section>
+
+    <!-- 2 and 3. Animal information with photos -->
+    <section class="animals">
+        <h2>Meet the Animals</h2>
+
+        <div class="cards">
+            <article>
+                <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=400"
+                     alt="African elephant standing on dry grassland">
+                <h3>Elephants</h3>
+                <p>The largest land animal on Earth. Elephants live in family herds
+                led by an older female and are threatened by ivory poaching.</p>
+                <p><strong>Status:</strong> Endangered</p>
+            </article>
+
+            <article>
+                <img src="images/lion.jpg" alt="Lion resting in the savanna">
+                <h3>Lions</h3>
+                <p>Lions live in groups called prides. They hunt mostly at night
+                and need large open areas, which are shrinking.</p>
+                <p><strong>Status:</strong> Vulnerable</p>
+            </article>
+
+            <article>
+                <img src="https://images.unsplash.com/photo-1534567110243-8875d64ca8ff?w=400"
+                     alt="Tall giraffe standing near acacia trees">
+                <h3>Giraffes</h3>
+                <p>The tallest animal in the world. A giraffe uses its long neck to
+                reach leaves high up in acacia trees.</p>
+                <p><strong>Status:</strong> Vulnerable</p>
+            </article>
+
+            <article>
+                <img src="images/cheetah.jpg" alt="Cheetah walking through tall grass">
+                <h3>Cheetahs</h3>
+                <p>The fastest land animal, able to sprint at over 100 km/h for a
+                short distance. Cheetahs are losing their hunting grounds.</p>
+                <p><strong>Status:</strong> Vulnerable</p>
+            </article>
+
+            <article>
+                <img src="images/rhino.jpg" alt="Black rhino standing on a grassy plain">
+                <h3>Rhinos</h3>
+                <p>Rhinos have been hunted heavily for their horns. Protected
+                sanctuaries in Kenya help the black rhino population recover.</p>
+                <p><strong>Status:</strong> Critically Endangered (black rhino)</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 4, 5 and 6. Quiz, score and feedback -->
+    <section class="quiz" id="quiz">
+        <h2>Animal Facts Quiz</h2>
+        <p class="quiz-score" id="score">Score: 0 / 5</p>
+
+        <div class="quiz-card">
+            <h3>1. What is the largest land animal on Earth?</h3>
+            <label><input type="radio" name="q1" value="a"> Lion</label>
+            <label><input type="radio" name="q1" value="b"> Elephant</label>
+            <label><input type="radio" name="q1" value="c"> Giraffe</label>
+            <button class="button" id="btn-q1" onclick="checkAnswer('q1')">Check Answer</button>
+            <p class="quiz-feedback" id="feedback-q1"></p>
+        </div>
+
+        <div class="quiz-card">
+            <h3>2. What is a group of lions called?</h3>
+            <label><input type="radio" name="q2" value="a"> A herd</label>
+            <label><input type="radio" name="q2" value="b"> A pack</label>
+            <label><input type="radio" name="q2" value="c"> A pride</label>
+            <button class="button" id="btn-q2" onclick="checkAnswer('q2')">Check Answer</button>
+            <p class="quiz-feedback" id="feedback-q2"></p>
+        </div>
+
+        <div class="quiz-card">
+            <h3>3. How many bones (vertebrae) are in a giraffe's neck?</h3>
+            <label><input type="radio" name="q3" value="a"> 7</label>
+            <label><input type="radio" name="q3" value="b"> 15</label>
+            <label><input type="radio" name="q3" value="c"> 30</label>
+            <button class="button" id="btn-q3" onclick="checkAnswer('q3')">Check Answer</button>
+            <p class="quiz-feedback" id="feedback-q3"></p>
+        </div>
+
+        <div class="quiz-card">
+            <h3>4. Which animal is the fastest on land?</h3>
+            <label><input type="radio" name="q4" value="a"> Cheetah</label>
+            <label><input type="radio" name="q4" value="b"> Lion</label>
+            <label><input type="radio" name="q4" value="c"> Rhino</label>
+            <button class="button" id="btn-q4" onclick="checkAnswer('q4')">Check Answer</button>
+            <p class="quiz-feedback" id="feedback-q4"></p>
+        </div>
+
+        <div class="quiz-card">
+            <h3>5. What is a rhino's horn made of?</h3>
+            <label><input type="radio" name="q5" value="a"> Bone</label>
+            <label><input type="radio" name="q5" value="b"> Ivory</label>
+            <label><input type="radio" name="q5" value="c"> Keratin</label>
+            <button class="button" id="btn-q5" onclick="checkAnswer('q5')">Check Answer</button>
+            <p class="quiz-feedback" id="feedback-q5"></p>
+        </div>
+
+        <p class="quiz-feedback" id="final-message"></p>
+        <div class="quiz-actions">
+            <button class="button" onclick="resetQuiz()">Restart Quiz</button>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 WildCare Wildlife Conservation</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
