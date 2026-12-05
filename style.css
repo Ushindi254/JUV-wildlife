@@ -1,10 +1,16 @@
 
+/* GENERAL PAGE STYLING */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #f4f5ed;
 }
 
+section {
+    margin-bottom: 20px;
+}
+
+/* HEADER AND NAVIGATION */
 header {
     background-color: darkgreen;
     color: white;
@@ -24,6 +30,7 @@ nav a:hover {
     color: yellow;
 }
 
+/* WELCOME SECTION */
 .welcome {
     background-color: #dce8d5;
     text-align: center;
@@ -34,6 +41,7 @@ nav a:hover {
     color: darkgreen;
 }
 
+/* BUTTONS */
 .button {
     display: inline-block;
     background-color: darkgreen;
@@ -43,6 +51,19 @@ nav a:hover {
     margin-top: 15px;
 }
 
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover, .button:hover {
+    background-color: #477a35;
+}
+
+/* ANIMAL SECTIONS AND CARDS */
 .animals {
     text-align: center;
     padding: 30px;
@@ -66,6 +87,34 @@ article img {
     object-fit: cover;
 }
 
+/* FORMS */
+input, select, textarea {
+    padding: 10px;
+    margin: 8px 0;
+    width: 90%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+/* TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: darkgreen;
+    color: white;
+}
+
+/* FOOTER */
 footer {
     background-color: darkgreen;
     color: white;
@@ -73,9 +122,19 @@ footer {
     padding: 15px;
 }
 
+/* MOBILE RESPONSIVENESS */
 @media (max-width: 600px) {
     header {
         flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
     }
 
     .cards {
@@ -83,8 +142,12 @@ footer {
         align-items: center;
     }
 
-    nav a {
-        display: inline-block;
-        margin: 5px;
+    table {
+        font-size: 13px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        max-width: 100%;
     }
 }
