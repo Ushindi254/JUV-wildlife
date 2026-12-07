@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate - WildCare</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.eyebrow { text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.8rem; font-weight: bold; color: #4a5a4a; margin: 0; }
+.table-wrap { overflow-x: auto; margin: 1rem 0 2rem; }
+.tiers { width: 100%; border-collapse: collapse; background: #ffffff; border: 1px solid #dfe6d8; }
+.tiers caption { text-align: left; padding: 0 0 0.75rem; font-size: 0.9rem; color: #4a5a4a; }
+.tiers th { background: #006400; color: #ffffff; text-align: left; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; padding: 1.1rem 1.5rem; }
+.tiers td { padding: 1.2rem 1.5rem; border-top: 1px solid #e3e9dd; vertical-align: middle; }
+.tiers tbody tr:nth-child(even) { background: #f0f3ec; }
+.tier-name { display: block; font-family: Georgia, "Times New Roman", serif; font-size: 1.25rem; color: #1f3a1f; }
+.tier-note { display: block; font-size: 0.85rem; color: #6b7a6b; margin-top: 0.25rem; }
+.tier-amount { font-weight: bold; font-size: 1.1rem; white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<header>
+<h2>WildCare</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="wildlife.html">Wildlife</a>
+<a href="donate.html">Donate</a>
+<a href="volunteer.html">Volunteer</a>
+</nav>
+</header>
+
+<main>
+<section class="welcome">
+<h1>Donate</h1>
+<p>Every contribution helps us protect wildlife and their habitats.</p>
+</section>
+
+<section>
+<p class="eyebrow">Choose your impact</p>
+<h2>Donation Tiers</h2>
+<p>The amounts below are sample tiers for our class project. They are not connected to a live payment system.</p>
+
+<div class="table-wrap">
+<table class="tiers">
+<caption>Choose the tier that suits you</caption>
+<thead>
+<tr>
+<th scope="col">Tier</th>
+<th scope="col">Amount</th>
+<th scope="col">What it supports</th>
+<th scope="col">Recognition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="tier-name">Bronze</span><span class="tier-note">A first step towards helping</span></td>
+<td class="tier-amount">KSh 500</td>
+<td>Food for animals in our care</td>
+<td>Thank-you email</td>
+</tr>
+<tr>
+<td><span class="tier-name">Silver</span><span class="tier-note">Help protect natural spaces</span></td>
+<td class="tier-amount">KSh 1,000</td>
+<td>Veterinary supplies</td>
+<td>Supporter certificate</td>
+</tr>
+<tr>
+<td><span class="tier-name">Gold</span><span class="tier-note">For committed supporters</span></td>
+<td class="tier-amount">KSh 2,500</td>
+<td>Habitat protection and patrols</td>
+<td>Name on our supporters page</td>
+</tr>
+<tr>
+<td><span class="tier-name">Platinum</span><span class="tier-note">Make a larger contribution</span></td>
+<td class="tier-amount">KSh 5,000</td>
+<td>Long-term conservation projects</td>
+<td>Partner mention</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section>
+<h2>Choose Your Donation</h2>
+<form id="donation-form">
+<label for="donation-amount">Donation amount</label>
+<select id="donation-amount" name="amount">
+<option value="">-- Select an amount --</option>
+<option value="500" data-tier="Bronze">Bronze - KSh 500</option>
+<option value="1000" data-tier="Silver">Silver - KSh 1,000</option>
+<option value="2500" data-tier="Gold">Gold - KSh 2,500</option>
+<option value="5000" data-tier="Platinum">Platinum - KSh 5,000</option>
+</select>
+<button type="button" id="donation-button" class="button">Show My Donation</button>
+</form>
+<p id="donation-result" aria-live="polite"></p>
+<p><small>This page only shows your chosen amount. No payment is taken.</small></p>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 WildCare Wildlife Conservation</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

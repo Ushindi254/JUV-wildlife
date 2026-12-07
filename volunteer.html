@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Volunteer - WildCare</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.volunteer-layout { display: grid; grid-template-columns: 1fr 1.4fr; gap: 3rem; align-items: start; padding: 2rem 0; text-align: left; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.15em; font-size: 0.8rem; font-weight: bold; color: #4a5a4a; margin: 0; }
+.intro h1 { font-family: Georgia, "Times New Roman", serif; font-size: 3rem; line-height: 1.1; color: #1f3a1f; margin: 0.5rem 0 1rem; }
+.intro h1 em { display: block; color: #6b8f5e; font-weight: normal; }
+.note { background: #e8eee3; border-left: 4px solid #6b8f5e; padding: 1.25rem 1.5rem; margin-top: 2rem; }
+.note h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.3rem; margin: 0 0 0.5rem; }
+.note p { margin: 0; font-size: 0.9rem; color: #4a5a4a; }
+.form-card { background: #ffffff; border: 1px solid #e3e9dd; padding: 2rem; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.field { margin-bottom: 1.5rem; }
+.field label, .field legend { display: block; font-weight: bold; font-size: 0.9rem; margin-bottom: 0.6rem; color: #1f3a1f; }
+.field input[type="text"], .field input[type="email"], .field input[type="tel"], .field select, .field textarea { width: 100%; box-sizing: border-box; padding: 0.9rem 1rem; border: 1px solid #dfe6d8; background: #fafaf7; font: inherit; }
+.field textarea { min-height: 7rem; resize: vertical; }
+fieldset.field { border: 0; padding: 0; margin: 0 0 1.5rem; }
+.field label.check { display: flex; align-items: center; gap: 0.75rem; font-weight: normal; margin-bottom: 0.6rem; }
+.req { color: #b00020; }
+#form-message { margin-top: 1rem; }
+@media (max-width: 800px) {
+  .volunteer-layout, .form-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>WildCare</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="wildlife.html">Wildlife</a>
+<a href="donate.html">Donate</a>
+<a href="volunteer.html">Volunteer</a>
+</nav>
+</header>
+
+<main>
+<section class="volunteer-layout">
+
+<div class="intro">
+<p class="eyebrow">Join the community</p>
+<h1>Volunteer <em>with us.</em></h1>
+<p>We welcome people interested in conservation education, community outreach and practical project support. Complete the form and tell us a little about yourself.</p>
+<aside class="note">
+<h2>Before you submit</h2>
+<p>This is a front-end demonstration form for a student project. It does not send or store your details.</p>
+</aside>
+</div>
+
+<div class="form-card">
+<form id="volunteer-form" novalidate>
+
+<div class="form-row">
+<div class="field">
+<label for="full-name">Full name <span class="req">*</span></label>
+<input type="text" id="full-name" name="fullName" placeholder="e.g. Amina Wanjiku">
+</div>
+<div class="field">
+<label for="email">Email address <span class="req">*</span></label>
+<input type="email" id="email" name="email" placeholder="you@example.com">
+</div>
+</div>
+
+<div class="form-row">
+<div class="field">
+<label for="phone">Phone number</label>
+<input type="tel" id="phone" name="phone" placeholder="e.g. 0712345678">
+</div>
+<div class="field">
+<label for="town">Town / County</label>
+<input type="text" id="town" name="town" placeholder="e.g. Nyeri">
+</div>
+</div>
+
+<div class="field">
+<label for="interest">Area of interest <span class="req">*</span></label>
+<select id="interest" name="interest">
+<option value="">Choose an area</option>
+<option value="Conservation education">Conservation education</option>
+<option value="Community outreach">Community outreach</option>
+<option value="Practical project support">Practical project support</option>
+<option value="Events and fundraising">Events and fundraising</option>
+</select>
+</div>
+
+<fieldset class="field">
+<legend>When are you available?</legend>
+<label class="check"><input type="checkbox" name="availability" value="Weekdays"> Weekdays</label>
+<label class="check"><input type="checkbox" name="availability" value="Weekends"> Weekends</label>
+<label class="check"><input type="checkbox" name="availability" value="School holidays"> School holidays</label>
+</fieldset>
+
+<div class="field">
+<label for="reason">Tell us why you want to volunteer</label>
+<textarea id="reason" name="reason" placeholder="Share your interests, experience or what you hope to learn..."></textarea>
+</div>
+
+<button type="submit" class="button">Submit application</button>
+</form>
+<div id="form-message" aria-live="polite"></div>
+</div>
+
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 WildCare Wildlife Conservation</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
