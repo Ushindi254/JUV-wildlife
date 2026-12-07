@@ -114,3 +114,75 @@ function resetQuiz() {
 
 
 // Member A: Final integration and testing
+
+
+/* =================================
+   MEMBER C: DONATION CALCULATOR
+   ================================= */
+
+const donationButton = document.getElementById("donation-button");
+
+if (donationButton) {
+    donationButton.addEventListener("click", function () {
+
+        const amountSelect = document.getElementById("donation-amount");
+        const result = document.getElementById("donation-result");
+
+        const selectedOption = amountSelect.options[amountSelect.selectedIndex];
+
+        if (amountSelect.value === "") {
+            result.textContent = "Please select a donation amount first.";
+            return;
+        }
+
+        const amount = amountSelect.value;
+        const tier = selectedOption.dataset.tier;
+
+        result.textContent =
+            `Thank you! You selected the ${tier} donation of KSh ${Number(amount).toLocaleString("en-KE")}.`;
+    });
+}
+
+
+/* =================================
+   MEMBER C: VOLUNTEER FORM VALIDATION
+   ================================= */
+
+const volunteerForm = document.getElementById("volunteer-form");
+
+if (volunteerForm) {
+    volunteerForm.addEventListener("submit", function (event) {
+
+        event.preventDefault();
+
+        const fullName = document.getElementById("full-name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const interest = document.getElementById("interest").value;
+        const message = document.getElementById("form-message");
+
+        // Check required fields
+        if (fullName === "" || email === "" || interest === "") {
+            message.textContent =
+                "Please fill in your full name, email address and area of interest.";
+            message.style.color = "red";
+            return;
+        }
+
+        // Validate email format
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(email)) {
+            message.textContent = "Please enter a valid email address.";
+            message.style.color = "red";
+            return;
+        }
+
+        // Successful front-end validation
+        message.textContent =
+            "Thank you for your interest in volunteering! Your form has passed validation. This is a demonstration and your details have not been submitted or stored.";
+
+        message.style.color = "darkgreen";
+
+        volunteerForm.reset();
+    });
+}
