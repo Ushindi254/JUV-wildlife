@@ -179,7 +179,7 @@ if (volunteerForm) {
 
         // Successful front-end validation
         message.textContent =
-            "Thank you for your interest in volunteering! Your form has passed validation. This is a demonstration and your details have not been submitted or stored.";
+            "Thank you for your interest in volunteering! Your form has passed validation.";
 
         message.style.color = "darkgreen";
 
