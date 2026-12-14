@@ -1,10 +1,16 @@
 
+/* GENERAL PAGE STYLING */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #f4f5ed;
 }
 
+section {
+    margin-bottom: 20px;
+}
+
+/* HEADER AND NAVIGATION */
 header {
     background-color: darkgreen;
     color: white;
@@ -24,6 +30,7 @@ nav a:hover {
     color: yellow;
 }
 
+/* WELCOME SECTION */
 .welcome {
     background-color: #dce8d5;
     text-align: center;
@@ -34,6 +41,7 @@ nav a:hover {
     color: darkgreen;
 }
 
+/* BUTTONS */
 .button {
     display: inline-block;
     background-color: darkgreen;
@@ -43,6 +51,19 @@ nav a:hover {
     margin-top: 15px;
 }
 
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover, .button:hover {
+    background-color: #477a35;
+}
+
+/* ANIMAL SECTIONS AND CARDS */
 .animals {
     text-align: center;
     padding: 30px;
@@ -66,6 +87,34 @@ article img {
     object-fit: cover;
 }
 
+/* FORMS */
+input, select, textarea {
+    padding: 10px;
+    margin: 8px 0;
+    width: 90%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+/* TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: darkgreen;
+    color: white;
+}
+
+/* FOOTER */
 footer {
     background-color: darkgreen;
     color: white;
@@ -73,9 +122,19 @@ footer {
     padding: 15px;
 }
 
+/* MOBILE RESPONSIVENESS */
 @media (max-width: 600px) {
     header {
         flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
     }
 
     .cards {
@@ -83,8 +142,83 @@ footer {
         align-items: center;
     }
 
-    nav a {
-        display: inline-block;
-        margin: 5px;
+    table {
+        font-size: 13px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+/* =================================
+   WILDLIFE QUIZ STYLING
+   ================================= */
+
+.quiz {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.quiz h2 {
+    color: darkgreen;
+    text-align: center;
+}
+
+.quiz-score {
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: darkgreen;
+}
+
+.quiz-card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-card h3 {
+    color: darkgreen;
+}
+
+.quiz-card label {
+    display: block;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.quiz-card input[type="radio"] {
+    width: auto;
+    margin-right: 8px;
+}
+
+.quiz-feedback {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.quiz-actions {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.quiz button:disabled {
+    background-color: #888;
+    cursor: not-allowed;
+}
+
+/* MOBILE QUIZ RESPONSIVENESS */
+@media (max-width: 600px) {
+    .quiz {
+        padding: 12px;
+    }
+
+    .quiz-card {
+        padding: 15px;
     }
 }
